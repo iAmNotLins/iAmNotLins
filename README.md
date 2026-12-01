@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iAmNotLins/iAmNotLins/3c3cf3b6e7b2f9292b1d039cd12683eb0941f721/assets/header.svg" width="100%" alt="Leonardo Lins Vidal: retrato em caracteres, DevOps Jr na Kirvano, experiência em AWS, CI/CD, Terraform e containers; CLF-C02, AIF-C01 e GH-200 concluídas; SAA em preparação." />
+  <img src="./assets/header.svg" width="100%" alt="Leonardo Lins Vidal, DevOps Jr na Kirvano. AWS, Terraform e GitHub Actions. AWS Solutions Architect – Associate (SAA-C03) concluída em 17/11/2026. Perfil completo em texto abaixo." />
 </p>
 
 ## `$ snake --eat=contributions`
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=iamnotlins&amp;theme=matrix&amp;style=snake" width="100%" alt="Snake Trail animado com as contribuições públicas de iamnotlins" />
+  <img src="./assets/contribution-snake.svg" width="100%" alt="Cobrinha verde percorrendo o calendário de contribuições de iAmNotLins no GitHub." />
 </p>
 
 ## `$ ssh connect`
@@ -21,21 +21,21 @@
 
 ## `$ whoami`
 
-Sou **Leonardo Lins Vidal**, **DevOps Jr na Kirvano**, com foco em cloud AWS, infraestrutura e automação de entregas em produção.
+Sou **Leonardo Lins Vidal**, **DevOps Jr na Kirvano**, uma plataforma de vendas de produtos digitais. Trabalho com AWS e Terraform para manter serviços em produção e automatizo entregas com GitHub Actions.
 
-Comecei na governança de TI e evoluí para DevOps na prática, resolvendo problemas reais. Hoje trabalho com pipelines de CI/CD, containers, migração de workloads para ECS e segurança da entrega, buscando reduzir tempo de build, tamanho de imagens e tarefas manuais.
+Comecei em TI com suporte a hospedagens Linux. Hoje migro aplicações para ECS Fargate, trago infraestrutura existente para o Terraform e acompanho cada mudança com métricas de saúde e um plano de retorno.
 
 ## `$ cat ~/impact.log`
 
 <table>
   <tr>
+    <th>📦 Migração para ARM64</th>
     <th>⚡ Tempo de build</th>
-    <th>📦 Imagem de produção</th>
     <th>🔐 Autenticação AWS</th>
   </tr>
   <tr>
-    <td align="center"><strong>~6 min → ~3 min</strong><br/>~50% de redução</td>
-    <td align="center"><strong>235 MB → 115 MB</strong><br/>~51% de redução</td>
+    <td align="center"><strong>11 serviços em produção</strong><br/>Pelo menos um alvo saudável no balanceador durante cada migração</td>
+    <td align="center"><strong>Até 2 min a menos</strong><br/>Build com imagem base pré-construída</td>
     <td align="center"><strong>OIDC + IAM Roles</strong><br/>Sem chaves de longa duração nos pipelines</td>
   </tr>
 </table>
@@ -43,25 +43,24 @@ Comecei na governança de TI e evoluí para DevOps na prática, resolvendo probl
 ## `$ ls -la ~/experience`
 
 **Kirvano · DevOps Jr**  
-Atuação em DevOps desde março de 2026 · promoção formal em julho de 2026.
+Atuação em DevOps desde março de 2026 · promoção formal em agosto de 2026.
 
 | Frente | O que construí |
 | :--- | :--- |
-| **CI/CD de microsserviços** | Migração de AWS CodeBuild/CodePipeline para GitHub Actions em staging, QA e produção, com lint, testes, migrations automáticas e deploy paralelo de serviços no ECS. |
-| **Otimização de builds** | Cache BuildKit/GHA e Yarn 4 para reduzir o tempo de build de aproximadamente 6 para 3 minutos. |
-| **Containers** | Dockerfile multi-stage, imagem base fixada por digest e remoção de devDependencies/sourcemaps: imagem de produção de 235 MB para 115 MB. |
-| **Segurança da entrega** | OIDC, Actions fixadas por SHA e IAM Roles com permissões mínimas por ambiente. |
-| **Infraestrutura AWS** | Migração de Lambda/API Gateway para ECS com Terraform em homologação e produção. |
-| **Metabase** | Implantação na AWS com CI/CD, SSH Deploy Key, AWS SSM e acesso via Zero Trust com Twingate/Cloudflare. |
-| **Organização e segurança** | Tagging de recursos AWS como base para observabilidade e FinOps; correção de vulnerabilidades em homologação. |
+| **CI/CD** | Migrei pipelines do CodeBuild e CodePipeline para o GitHub Actions, com autenticação via OIDC e permissões por ambiente. |
+| **Containers** | Migrei 11 serviços do ECS Fargate para ARM64 (Graviton). Validei as imagens em homologação e acompanhei a saúde dos serviços pelo balanceador durante as viradas em produção. |
+| **Terraform** | Criei a infraestrutura da área de membros na migração de Lambda para Fargate. Depois, importei tabelas DynamoDB e permissões IAM existentes para o Terraform. |
+| **Dados e BI** | Implantei o Metabase na AWS, migrei seu banco interno de MySQL para Aurora PostgreSQL e configurei o acesso ao Athena com uma role entre contas. |
+| **Confiabilidade e custos** | Criei alertas de falha de deploy com EventBridge e SNS e alertas de custo com AWS Budgets. |
 
 ## `$ ls ~/stack`
 
 | Área | Tecnologias e práticas |
 | :--- | :--- |
-| **Cloud e infraestrutura** | AWS · ECS · EC2 · Lambda · API Gateway · CloudWatch · SSM · IAM |
+| **Cloud e infraestrutura** | AWS · ECS Fargate · EC2 · Lambda · ALB · CloudFront |
 | **Entrega e containers** | GitHub Actions · Docker · BuildKit · Git |
-| **Infraestrutura como código** | Terraform |
+| **Infraestrutura como código** | Terraform · importação de recursos · revisão de planos e detecção de drift |
+| **Dados e observabilidade** | Aurora PostgreSQL · DynamoDB · Athena · CloudWatch · EventBridge · SNS |
 | **Sistemas e automação** | Linux · Nginx · Shell Script · Python |
 | **Segurança e acesso** | OIDC · IAM Roles · Cloudflare · Twingate |
 | **Em aprofundamento** | Arquitetura AWS · Observabilidade · Kubernetes · FinOps |
@@ -70,11 +69,13 @@ Atuação em DevOps desde março de 2026 · promoção formal em julho de 2026.
 
 | Certificação / credencial | Status |
 | :--- | :--- |
+| **AWS Certified Solutions Architect – Associate · SAA-C03** | ✅ Concluída em 17/11/2026 · [Credencial no Credly](https://www.credly.com/badges/3b8ff5cc-18ba-43e3-8955-471e99577982/public_url) |
 | **AWS Certified Cloud Practitioner · CLF-C02** | ✅ Concluída |
 | **AWS Certified AI Practitioner · AIF-C01** | ✅ Concluída |
 | **GitHub Actions · GH-200** | ✅ Concluída |
 | **AWS Serverless · microcredencial** | ✅ Concluída |
-| **AWS Certified Solutions Architect – Associate · SAA** | 📚 Em preparação |
+| **FinOps Certified FOCUS Analyst 2026** | ✅ Concluída |
+| **Databricks Academy Accreditation – Generative AI Fundamentals** | ✅ Concluída |
 
 <details>
 <summary><strong>$ cat ~/education.txt</strong> · Formação e estudos complementares</summary>
@@ -96,7 +97,7 @@ Projeto público de implantação do Metabase, conectando infraestrutura e autom
 
 ## `$ tail -f ~/learning.log`
 
-- **Próxima certificação:** AWS Solutions Architect – Associate.
+- **Próxima certificação:** HashiCorp Terraform Associate.
 - **Arquitetura:** entender os requisitos e as escolhas por trás de cada serviço AWS.
 - **Observabilidade:** conectar métricas, logs e alertas ao diagnóstico de problemas.
 - **Evolução contínua:** aprofundar IaC, Kubernetes e práticas de confiabilidade.
@@ -112,6 +113,3 @@ Sempre aberto a trocar experiências sobre **AWS, automação e cultura DevOps**
 <p align="center"><sub>Aprender. Automatizar. Evoluir.</sub></p>
 
 </details>
-
-
-
