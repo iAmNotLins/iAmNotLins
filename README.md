@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Leonardo Lins Vidal, DevOps Jr na Kirvano. AWS, Terraform e GitHub Actions. AWS Certified Solutions Architect – Associate (SAA-C03) concluída. Experiências, stack e projetos na versão em texto abaixo." />
+  <img src="https://raw.githubusercontent.com/iAmNotLins/iAmNotLins/4b65064daf98b9c6ffd2156e34306b3bdd0b7412/assets/header.svg" width="100%" alt="Leonardo Lins Vidal, DevOps Jr na Kirvano. AWS, Terraform e GitHub Actions. AWS Certified Solutions Architect – Associate (SAA-C03) concluída. Experiências, stack e projetos na versão em texto abaixo." />
 </p>
 
 ## `$ snake --eat=contributions`
